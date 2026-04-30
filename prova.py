@@ -24,7 +24,7 @@ while quantidade > 0:
 
     quantidade -= 1
 
-print('\nBoletim da turma')
+print('Boletim da turma')
 
 i = 0
 while i < len(historico_escolar):
